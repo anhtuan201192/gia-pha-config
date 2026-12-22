@@ -77,23 +77,23 @@
     <p class="meta">
       <strong>Ứng dụng:</strong> Cội Nguồn (Gia phả &amp; Ngày giỗ)
     </p>
-    <p class="meta"><strong>Ngày có hiệu lực:</strong> 20/12/2026</p>
+    <p class="meta"><strong>Ngày có hiệu lực:</strong> 22/12/2026</p>
 
     <p class="summary">
-      Cội Nguồn là ứng dụng Android hoạt động chủ yếu ngoại tuyến. Dữ liệu gia
-      đình do người dùng nhập được lưu trên thiết bị và không được nhà phát
-      triển tải lên máy chủ hoặc dùng cho quảng cáo. Bản miễn phí có thể hiển
-      thị quảng cáo Google AdMob; SDK quảng cáo có thể xử lý dữ liệu kỹ thuật
-      như mô tả dưới đây.
+      Cội Nguồn có thể sử dụng không cần tài khoản ở chế độ ngoại tuyến. Khi
+      người dùng chủ động đăng ký, đăng nhập hoặc sử dụng Cội Nguồn Online,
+      thông tin tài khoản và dữ liệu cây được chọn sẽ được gửi đến máy chủ để
+      lưu trữ, chia sẻ và cung cấp chức năng online. Dữ liệu gia phả không được
+      dùng để cá nhân hóa quảng cáo.
     </p>
 
     <h2>1. Phạm vi áp dụng</h2>
     <p>
       Chính sách này áp dụng cho ứng dụng Android
       <strong>Cội Nguồn</strong> (tên gói <code>com.dnbee.coinguon</code>)
-      trong phiên bản Phase 1 phát hành trên Google Play. Phiên bản này không
-      yêu cầu tài khoản, đăng nhập, gói thuê bao hoặc đồng bộ dữ liệu gia phả
-      với máy chủ. Bản miễn phí có thể hiển thị quảng cáo banner tối thiểu.
+      phát hành trên Google Play. Ứng dụng hỗ trợ cả chế độ ngoại tuyến không
+      cần tài khoản và chế độ online do người dùng chủ động lựa chọn. Bản miễn
+      phí có thể hiển thị quảng cáo banner tối thiểu.
     </p>
 
     <h2>2. Dữ liệu người dùng nhập vào ứng dụng</h2>
@@ -104,9 +104,17 @@
       khác do người dùng tự cung cấp.
     </p>
     <p>
-      Các dữ liệu trên được lưu trong vùng lưu trữ riêng của ứng dụng trên
-      thiết bị. Nhà phát triển không nhận, không xem, không thu thập và không
-      chia sẻ dữ liệu gia phả đó.
+      Ở chế độ ngoại tuyến, các dữ liệu trên được lưu trong vùng lưu trữ riêng
+      của ứng dụng trên thiết bị. Ứng dụng không tự động tải dữ liệu offline
+      lên máy chủ.
+    </p>
+    <p>
+      Khi người dùng chủ động tạo cây online từ dữ liệu trên máy, hoặc tải một
+      cây online về thiết bị, dữ liệu của cây đó được truyền giữa ứng dụng và
+      máy chủ Cội Nguồn. Snapshot online có thể gồm thông tin dòng họ, thành
+      viên, quan hệ gia đình, ngày sinh, ngày mất, ngày giỗ, nơi an táng, sự
+      kiện, ghi chú và cài đặt liên quan của cây. Người có quyền truy cập cây
+      theo lời mời và vai trò được cấp có thể xem dữ liệu của cây online đó.
     </p>
     <p>
       Người dùng có trách nhiệm chỉ nhập và chia sẻ thông tin mà mình có quyền
@@ -131,8 +139,10 @@
     <p>
       Nếu người dùng bật nhắc nhở, ứng dụng sẽ xin quyền gửi thông báo và lập
       lịch thông báo cục bộ cho ngày giỗ, sự kiện hoặc nội dung liên quan.
-      Thông báo được xử lý trên thiết bị; ứng dụng Phase 1 không sử dụng push
-      token và không gửi nội dung thông báo đến máy chủ của nhà phát triển.
+      Thông báo cục bộ được xử lý trên thiết bị; ứng dụng hiện không sử dụng
+      push token. Khi người dùng sử dụng chức năng sự kiện online, máy chủ có
+      thể lưu sự kiện, đối tượng nhận và trạng thái đã đọc để hiển thị trong
+      hộp thư của các tài khoản có liên quan.
       Người dùng có thể tắt nhắc nhở trong ứng dụng hoặc trong phần cài đặt
       Android.
     </p>
@@ -155,7 +165,44 @@
       sách hợp lệ yêu cầu cập nhật phiên bản.
     </p>
 
-    <h2>6. Quảng cáo và quyền riêng tư quảng cáo</h2>
+    <h2>6. Tài khoản và Cội Nguồn Online</h2>
+    <p>
+      Khi đăng ký bằng tài khoản nội bộ, máy chủ xử lý tên đăng nhập, tên hiển
+      thị và mật khẩu. Mật khẩu được lưu dưới dạng giá trị băm, không lưu dưới
+      dạng văn bản thuần. Khi đăng nhập, ứng dụng lưu token phiên đăng nhập
+      trong vùng lưu trữ bảo mật của thiết bị để duy trì phiên.
+    </p>
+    <p>
+      Nếu người dùng chọn đăng nhập bằng Google, Google cung cấp cho Cội Nguồn
+      mã định danh tài khoản Google, email đã xác minh, tên hiển thị và có thể
+      có ảnh đại diện. ID token của Google được gửi đến máy chủ để xác minh và
+      tạo hoặc đăng nhập tài khoản; ứng dụng không nhận mật khẩu Google. Việc
+      Google xử lý dữ liệu trong quá trình đăng nhập tuân theo
+      <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.
+    </p>
+    <p>
+      Dịch vụ online còn xử lý thông tin cây và tư cách thành viên, vai trò,
+      lời mời, mã lời mời đã băm, thời điểm tạo/cập nhật/đăng nhập, thời hạn sử
+      dụng online và dữ liệu kỹ thuật cần thiết để xác thực, bảo mật, vận hành
+      và xử lý lỗi. Tên cây, tên người gửi lời mời và thông tin thành viên đích
+      có thể được hiển thị cho người nhận hoặc người có mã mời hợp lệ.
+    </p>
+
+    <h2>7. Mục đích xử lý dữ liệu online</h2>
+    <p>Dữ liệu online được xử lý để:</p>
+    <ul>
+      <li>Tạo, xác thực, duy trì và bảo vệ tài khoản.</li>
+      <li>Lưu trữ cây online mà người dùng chủ động tạo hoặc tải lên.</li>
+      <li>Thực hiện phân quyền, lời mời và chia sẻ cây với người thân.</li>
+      <li>Cung cấp sự kiện, thông báo trong ứng dụng và trạng thái dịch vụ.</li>
+      <li>Ngăn chặn lạm dụng, điều tra lỗi và bảo đảm an toàn hệ thống.</li>
+    </ul>
+    <p>
+      Nhà phát triển không bán dữ liệu cá nhân, không dùng nội dung gia phả để
+      tiếp thị và không gửi nội dung gia phả cho Google Mobile Ads.
+    </p>
+
+    <h2>8. Quảng cáo và quyền riêng tư quảng cáo</h2>
     <p>
       Bản miễn phí sử dụng Google AdMob để hiển thị banner ở cuối danh sách
       thành viên và lịch cúng. Ứng dụng không hiển thị quảng cáo toàn màn hình
@@ -183,63 +230,89 @@
       tải lỗi, vị trí quảng cáo tự ẩn và các chức năng gia phả vẫn hoạt động.
     </p>
 
-    <h2>7. Dịch vụ và bên thứ ba</h2>
-    <p>Ứng dụng Phase 1 có thể tương tác với:</p>
+    <h2>9. Dịch vụ và bên thứ ba</h2>
+    <p>Ứng dụng có thể tương tác với:</p>
     <ul>
       <li>Google Play để phân phối và cập nhật ứng dụng.</li>
+      <li>Google Sign-In để xác minh danh tính khi người dùng lựa chọn.</li>
       <li>GitHub Pages để cung cấp cấu hình phiên bản công khai.</li>
       <li>Google AdMob để quản lý consent và hiển thị quảng cáo banner.</li>
+      <li>
+        Nhà cung cấp hạ tầng máy chủ, cơ sở dữ liệu và bảo mật cần thiết để vận
+        hành Cội Nguồn Online. Các đơn vị này chỉ xử lý dữ liệu để cung cấp
+        dịch vụ kỹ thuật cho Cội Nguồn.
+      </li>
       <li>
         Dịch vụ do người dùng lựa chọn khi xuất hoặc chia sẻ tệp sao lưu.
       </li>
     </ul>
     <p>
-      Nhà phát triển không bán dữ liệu và không sử dụng dữ liệu gia phả cho
-      hoạt động tiếp thị, nhắm mục tiêu quảng cáo hoặc lập hồ sơ người dùng.
+      Dữ liệu cũng có thể được cung cấp khi pháp luật yêu cầu, hoặc khi cần để
+      bảo vệ người dùng, quyền hợp pháp và an toàn của dịch vụ.
     </p>
 
-    <h2>8. Lưu giữ và xóa dữ liệu</h2>
+    <h2>10. Lưu giữ và xóa dữ liệu</h2>
     <p>
       Dữ liệu gia phả được giữ trên thiết bị cho đến khi người dùng xóa dữ
       liệu trong ứng dụng, khôi phục bằng một bản sao lưu khác, xóa dữ liệu
-      ứng dụng trong Android hoặc gỡ cài đặt ứng dụng. Vì nhà phát triển không
-      nhận dữ liệu gia phả và Phase 1 không có tài khoản online, nhà phát
-      triển không có bản sao trên máy chủ để xóa thay người dùng.
+      ứng dụng trong Android hoặc gỡ cài đặt ứng dụng. Đăng xuất chỉ xóa phiên
+      đăng nhập trên thiết bị; không tự động xóa tài khoản hoặc dữ liệu cây đã
+      lưu trên máy chủ.
     </p>
     <p>
       Các tệp sao lưu do người dùng xuất phải được người dùng tự xóa tại nơi
       đã lưu hoặc yêu cầu dịch vụ nhận tệp xử lý theo chính sách của dịch vụ
       đó.
     </p>
-
-    <h2>9. Bảo mật</h2>
     <p>
-      Ứng dụng sử dụng vùng lưu trữ riêng của Android và kết nối HTTPS cho
-      việc kiểm tra phiên bản. Tuy nhiên, không có biện pháp lưu trữ hoặc
-      truyền tải nào bảo đảm an toàn tuyệt đối. Người dùng nên bảo vệ thiết bị
-      bằng khóa màn hình, chỉ chia sẻ bản sao lưu với người tin cậy và lưu tệp
-      sao lưu tại nơi an toàn.
+      Thông tin tài khoản, tư cách thành viên và dữ liệu cây online được giữ
+      trong thời gian cần thiết để cung cấp dịch vụ, bảo vệ hệ thống và đáp ứng
+      nghĩa vụ pháp lý. Người dùng có thể gửi yêu cầu truy cập, sửa hoặc xóa
+      tài khoản và dữ liệu online đến email tại mục Liên hệ. Nhà phát triển có
+      thể yêu cầu xác minh danh tính và sẽ xử lý yêu cầu trong phạm vi quyền
+      của người yêu cầu, quyền của các thành viên khác và quy định pháp luật.
+      Một số bản sao lưu hoặc bản ghi bảo mật có thể được giữ trong thời gian
+      giới hạn trước khi bị ghi đè hoặc xóa an toàn.
     </p>
 
-    <h2>10. Quyền riêng tư của trẻ em</h2>
+    <h2>11. Bảo mật</h2>
     <p>
-      Ứng dụng không được thiết kế để trẻ em tự tạo tài khoản hoặc gửi dữ liệu
-      cho nhà phát triển. Nếu người dùng trưởng thành nhập thông tin về trẻ em
-      vào gia phả, dữ liệu đó vẫn chỉ được lưu trên thiết bị và do người dùng
-      quản lý như mô tả trong chính sách này.
+      Ứng dụng sử dụng vùng lưu trữ riêng của Android, vùng lưu trữ bảo mật cho
+      phiên đăng nhập, mật khẩu được băm ở máy chủ và kết nối HTTPS cho dịch vụ
+      production. Tuy nhiên, không có biện pháp lưu trữ hoặc truyền tải nào
+      bảo đảm an toàn tuyệt đối. Người dùng nên bảo vệ thiết bị bằng khóa màn
+      hình, giữ bí mật thông tin đăng nhập và mã mời, chỉ chia sẻ dữ liệu với
+      người tin cậy và lưu tệp sao lưu tại nơi an toàn.
     </p>
 
-    <h2>11. Thay đổi chính sách</h2>
+    <h2>12. Quyền riêng tư của trẻ em</h2>
+    <p>
+      Ứng dụng không hướng đến việc trẻ em tự tạo tài khoản. Nếu người dùng
+      trưởng thành nhập hoặc tải lên thông tin về trẻ em trong gia phả, người
+      đó phải có quyền phù hợp và chịu trách nhiệm quản lý, chia sẻ thông tin
+      theo chính sách này. Nếu cho rằng dữ liệu trẻ em được cung cấp không phù
+      hợp, vui lòng liên hệ để yêu cầu xem xét và xử lý.
+    </p>
+
+    <h2>13. Quyền và lựa chọn của người dùng</h2>
+    <ul>
+      <li>Có thể tiếp tục dùng chức năng offline mà không tạo tài khoản.</li>
+      <li>Chỉ dữ liệu được người dùng chủ động đưa vào cây online mới được tải lên.</li>
+      <li>Có thể đăng xuất để xóa token phiên khỏi thiết bị.</li>
+      <li>Có thể quản lý quyền riêng tư quảng cáo như mô tả tại mục 8.</li>
+      <li>Có thể liên hệ để yêu cầu truy cập, sửa hoặc xóa dữ liệu online.</li>
+    </ul>
+
+    <h2>14. Thay đổi chính sách</h2>
     <p>
       Chính sách này có thể được cập nhật khi chức năng hoặc cách xử lý dữ
       liệu của ứng dụng thay đổi. Ngày có hiệu lực ở đầu trang sẽ được cập
-      nhật tương ứng. Nếu một phiên bản tương lai bổ sung tài khoản, đồng bộ
-      online, phân tích, quảng cáo hoặc dịch vụ mới, chính sách sẽ được sửa
-      trước khi chức năng đó được phát hành. Việc tích hợp quảng cáo tối thiểu
-      của Phase 1 được mô tả tại mục 6 của chính sách này.
+      nhật tương ứng. Nếu cách thu thập, sử dụng, chia sẻ hoặc lưu giữ dữ liệu
+      thay đổi đáng kể, chính sách sẽ được cập nhật trước hoặc cùng thời điểm
+      thay đổi được áp dụng.
     </p>
 
-    <h2>12. Liên hệ</h2>
+    <h2>15. Liên hệ</h2>
     <p>
       Nếu có câu hỏi hoặc yêu cầu liên quan đến quyền riêng tư, vui lòng liên
       hệ nhà phát triển ứng dụng Cội Nguồn:
@@ -250,8 +323,8 @@
     </p>
 
     <footer>
-      Chính sách này chỉ phản ánh hành vi của bản Android Phase 1 được mô tả ở
-      trên.
+      Chính sách này phản ánh cả chế độ ngoại tuyến và các chức năng Cội Nguồn
+      Online có trong bản phát hành Android hiện tại.
     </footer>
   </main>
 </body>
